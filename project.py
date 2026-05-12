@@ -8,26 +8,20 @@ from datetime import datetime
 video_capture = cv2.VideoCapture(0)
 s = True
 
-lakshay_image = face_recognition.load_image_file("photos/lakshay.jpg")
-lakshay_encoding = face_recognition.face_encodings(lakshay_image)[0]
+AlbertEinstein_image = face_recognition.load_image_file("photos/AlbertEinstein.jpg")
+AlbertEinstein_encoding = face_recognition.face_encodings(AlbertEinstein_image)[0]
 
-archit1_image = face_recognition.load_image_file("photos/archit1.jpg")
-archit1_encoding = face_recognition.face_encodings(archit1_image)[0]
+ElonMusk_image = face_recognition.load_image_file("photos/ElonMusk.jpg")
+ElonMusk_encoding = face_recognition.face_encodings(ElonMusk_image)[0]
 
-chetna_image = face_recognition.load_image_file("photos/chetna.jpg")
-chetna_encoding = face_recognition.face_encodings(chetna_image)[0]
+IsaacNewton_image = face_recognition.load_image_file("photos/IsaacNewton.jpg")
+IsaacNewton_encoding = face_recognition.face_encodings(IsaacNewton_image)[0]
 
-divyanshi_image = face_recognition.load_image_file("photos/divyanshi.jpg")
-divyanshi_encoding = face_recognition.face_encodings(divyanshi_image)[0]
+NikolaTesla_image = face_recognition.load_image_file("photos/NikolaTesla.jpg")
+NikolaTesla_encoding = face_recognition.face_encodings(NikolaTesla_image)[0]
 
-tejas_image = face_recognition.load_image_file("photos/tejas.jpg")
-tejas_encoding = face_recognition.face_encodings(tejas_image)[0]
-   
-aadi_image = face_recognition.load_image_file("photos/aadi.jpg")
-aadi_encoding = face_recognition.face_encodings(aadi_image)[0]
-
-known_faces_names = ["lakshay", "chetna" , "divyanshi", "tejas", "aadi","archit1"]
-known_face_encodings = [lakshay_encoding, chetna_encoding , divyanshi_encoding , tejas_encoding, aadi_encoding, archit1_encoding]
+known_faces_names = ["AlbertEinstein", "IsaacNewton" , "NikolaTesla", "ElonMusk"]
+known_face_encodings = [AlbertEinstein_encoding, IsaacNewton_encoding , NikolaTesla_encoding , ElonMusk_encoding]
 students = known_faces_names.copy()
 
 face_locations = []

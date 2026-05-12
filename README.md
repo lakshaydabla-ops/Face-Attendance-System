@@ -33,3 +33,5 @@ Install all required libraries using:
 
 ```bash
 pip install opencv-python face-recognition numpy cmake dlib
+
+NOTE -> If not working in the latest version of python try using 3.8.10. This will work surely
